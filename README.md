@@ -68,6 +68,13 @@ The goal is to go beyond a basic food-ordering program by exploring smart saving
 
 ---
 
+## 🎬 Watch KhaLeBro in Action
+
+[![Watch KhaLeBro Demo](KhaLeBro_Demo_Video_Thumbnail.png)](KhaLeBro_Demo_Arya_Patel.mp4)
+
+🎥 [Watch the Official Demo Video](KhaLeBro_Demo_Arya_Patel.mp4)
+
+
 ### ❤️ Made with Code, Creativity & Desi Masti!
 
 **KhaLeBro — TU ORDER KAR, HUM DEKH LENGE!**
